@@ -1,0 +1,16 @@
+{
+  "Name": "2026-12 (Aralık) + IIS plan dışı güncellemesi",
+  "_not": "MinimumUBR: 8 Aralık kümülatif güncellemesinin build sonu. IisMinimumUBR: 10 Aralık plan dışı (OOB) güncellemenin build sonu; yalnızca IIS kurulu sunucularda aranır. Kaynak: Microsoft Support KB sayfaları.",
+  "Builds": {
+    "14393": { "MinimumUBR": 9782,  "IisMinimumUBR": 9784,  "RequiredKBs": ["KB5134786", "KB5143581"] },
+    "17763": { "MinimumUBR": 9623,  "IisMinimumUBR": 9625,  "RequiredKBs": ["KB5134640", "KB5143582"] },
+    "20348": { "MinimumUBR": 6016,  "IisMinimumUBR": 6019,  "RequiredKBs": ["KB5133464", "KB5143584"] },
+    "26100": { "MinimumUBR": 34029, "IisMinimumUBR": 34034, "RequiredKBs": ["KB5134635", "KB5143580"] }
+  },
+  "IisRequiredKBs": {
+    "14393": ["KB5143581"],
+    "17763": ["KB5143582"],
+    "20348": ["KB5143584"],
+    "26100": ["KB5143580", "KB5143588"]
+  }
+}
